@@ -1,0 +1,15 @@
+<html>
+<head>
+<style>
+*{
+  text-align:center;
+color:red;
+}
+</style>
+</head>
+<body>
+<h1>This is a heading</h1>
+<h2>Aditya university</h2>
+<p>This is a paragarph</p>
+</body>
+</html>

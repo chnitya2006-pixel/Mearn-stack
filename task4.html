@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    .skills-section {
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .skills-section h2 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 30px;
+    }
+
+    .skills-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+    }
+
+    .skill {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 120px;
+      padding: 10px;
+      background-color: #ecf0f1;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .skill img {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 10px;
+    }
+
+    .skill p {
+      margin: 0;
+      text-align: center;
+      font-weight: bold;
+      color: #2c3e50;
+    }
+
+    .skill:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="skills-section">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+      <div class="skill">
+        <img src="html-logo.png" alt="HTML Logo">
+        <p>HTML</p>
+      </div>
+      <div class="skill">
+        <img src="css-logo.png" alt="CSS Logo">
+        <p>CSS</p>
+      </div>
+      <div class="skill">
+        <img src="js-logo.png" alt="JavaScript Logo">
+        <p>JavaScript</p>
+      </div>
+      <div class="skill">
+        <img src="react-logo.png" alt="React Logo">
+        <p>React</p>
+      </div>
+      <div class="skill">
+        <img src="node-logo.png" alt="Node.js Logo">
+        <p>Node.js</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
